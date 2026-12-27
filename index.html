@@ -1,0 +1,231 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <!-- Clair et sombre sont gérés ici : pas d'assombrissement automatique du navigateur. -->
+  <meta name="color-scheme" content="light dark">
+  <title>Politique de confidentialité — Toméo Reader</title>
+  <style>
+    /* --- Thème : une seule source de vérité par variables. --- */
+    :root {
+      color-scheme: light dark;
+      --bg: #faf9f7;
+      --fg: #1f2328;
+      --muted: #5b616b;
+      --card-bg: #ffffff;
+      --card-border: #e7e5e1;
+      --link: #2563eb;
+      --code-bg: #eceae6;
+      --code-fg: #1f2328;
+    }
+    @media (prefers-color-scheme: dark) {
+      :root {
+        --bg: #16181d;
+        --fg: #e8e8ea;
+        --muted: #a2a9b4;
+        --card-bg: #1f232b;
+        --card-border: #333a45;
+        --link: #7bb0ff;
+        --code-bg: #2c313b;
+        --code-fg: #e8e8ea;
+      }
+    }
+
+    * { box-sizing: border-box; }
+    body {
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+      line-height: 1.65; margin: 0; padding: 2.5rem 1.25rem;
+      background: var(--bg); color: var(--fg);
+    }
+    main { max-width: 720px; margin: 0 auto; }
+    h1 { font-size: 1.9rem; margin: 0 0 .25rem; }
+    h2 { font-size: 1.2rem; margin: 2rem 0 .5rem; }
+    .sub { color: var(--muted); margin-top: 0; }
+    .card {
+      background: var(--card-bg);
+      border: 1px solid var(--card-border);
+      border-radius: 12px;
+      padding: 1rem 1.25rem; margin: 1.25rem 0;
+    }
+    h3 { font-size: 1rem; margin: 1.25rem 0 .35rem; }
+    hr { border: 0; border-top: 1px solid var(--card-border); margin: 3rem 0; }
+    ul { padding-left: 1.2rem; }
+    li { margin: .35rem 0; }
+    a { color: var(--link); }
+    code {
+      background: var(--code-bg); color: var(--code-fg);
+      padding: .1rem .35rem; border-radius: 4px; font-size: .9em;
+    }
+    footer { margin-top: 2.5rem; font-size: .85rem; color: var(--muted); }
+  </style>
+</head>
+<body>
+<main>
+  <p class="sub"><a href="#fr">Français</a> · <a href="#en">English</a></p>
+
+
+  <section id="fr" lang="fr">
+  <h1>Politique de confidentialité de Toméo Reader</h1>
+  <p class="sub">Dernière mise à jour : 25 décembre 2026</p>
+
+  <div class="card">
+    <strong>En résumé :</strong> Toméo Reader ne demande aucun compte et n’envoie <strong>aucune donnée à son développeur</strong>. L’application ne contient ni publicité, ni mesure d’audience. Vos données de lecture sont enregistrées sur votre appareil ; elles peuvent en sortir par la sauvegarde Android, si elle est activée, et par le Coffre, l’export ou le partage, si vous les utilisez. Cette page détaille chaque cas.
+  </div>
+
+  <h2>1. Qui sommes-nous</h2>
+  <p>Toméo Reader est une application Android qui lit vos fichiers de BD, mangas, webtoons, PDF et EPUB, depuis votre appareil ou depuis un serveur de fichiers (NAS). Elle ne fournit aucun livre. Pour toute question relative à cette politique, vous pouvez nous écrire à <a href="mailto:contact.application.tomeo@gmail.com">contact.application.tomeo@gmail.com</a>.</p>
+
+  <h2>2. Données que nous collectons</h2>
+  <p><strong>Aucune.</strong> L’application ne crée aucun compte et n’envoie aucune donnée à son développeur, qui n’exploite aucun serveur pour elle. Elle ne contient ni publicité, ni outil de mesure d’audience, ni outil de rapport de plantage.</p>
+  <p>Google Play, qui distribue l’application, est un service de Google : il peut transmettre au développeur des statistiques et des rapports de plantage, selon les réglages de votre appareil.</p>
+
+  <h2>3. Où sont vos données</h2>
+
+  <h3>Sur votre appareil</h3>
+  <p>L’application enregistre dans son stockage privé :</p>
+  <ul>
+    <li>pour chaque livre que vous lisez ou marquez, le nom et la taille du fichier, la page, les dates de lecture, l’état (lu, favori, masqué), les collections, les signets et vos corrections de titre ou de série. Dans un livre de texte, un signet garde aussi un court extrait du passage ;</li>
+    <li>vos réglages, et vos réglages par série ;</li>
+    <li>la liste de vos dossiers et de vos serveurs (adresse, partage, nom d’utilisateur), et un index des livres qu’ils contiennent ;</li>
+    <li>les couvertures, des pages extraites des archives, et les livres que vous choisissez de garder sur l’appareil ;</li>
+    <li>un identifiant aléatoire et le modèle de l’appareil, qui servent au Coffre. Ils ne quittent pas l’appareil tant que vous n’utilisez ni le Coffre, ni l’export.</li>
+  </ul>
+  <p>Le mot de passe d’un partage réseau est chiffré sur l’appareil, avec une clé protégée par le Keystore d’Android. Il n’est écrit ni dans le Coffre, ni dans les exports.</p>
+  <p>Un fichier ouvert depuis une autre application n’est pas modifié. Sa progression est gardée, sous son nom.</p>
+
+  <h3>Dans la sauvegarde Android, si elle est activée</h3>
+  <p>Si la sauvegarde Android est activée sur votre appareil, elle peut inclure vos réglages et vos données de lecture : noms des fichiers, dates et progression, livres masqués, corrections, collections, signets et courts extraits associés. Cette sauvegarde est faite par Android vers votre compte Google, pas vers nous. Les mêmes données peuvent être copiées lors du transfert d’un appareil à un autre.</p>
+  <p>Les règles de sauvegarde de l’application <strong>excluent</strong> les mots de passe, les adresses de serveurs, l’index de la bibliothèque et les livres.</p>
+
+  <h3>Dans le Coffre, si vous l’activez</h3>
+  <p>Le Coffre partage vos données de lecture entre vos appareils. Il est facultatif et reste éteint tant que vous n’avez pas choisi son emplacement : un dossier de l’appareil ou un partage réseau. Ensuite, il se synchronise sans autre geste de votre part. Chaque appareil y écrit votre progression, vos dates de lecture, vos favoris, vos livres masqués, vos collections, vos signets et leurs extraits, vos corrections, vos réglages par série, les noms des fichiers lus, ainsi qu’un identifiant aléatoire, le nom et le modèle de l’appareil.</p>
+  <p>Ces données sont lisibles et <strong>ne sont pas chiffrées</strong> : toute personne qui a accès à ce dossier peut les lire. Si ce dossier est synchronisé par un service en ligne, ce service les reçoit.</p>
+
+  <h3>Dans un export ou un partage, à votre demande</h3>
+  <ul>
+    <li><strong>Exporter</strong> écrit un fichier de même contenu que le Coffre, non chiffré, dans le dossier que vous choisissez.</li>
+    <li><strong>Partager la page</strong> transmet l’image de la page, nommée d’après le livre, par la feuille de partage d’Android. Une copie de cette image reste dans le cache de l’application. Elle est effacée au partage suivant, par « Vider le cache », ou au premier démarrage de l’application passé un jour.</li>
+    <li><strong>Enregistrer la page</strong> ajoute l’image à vos images, dans le dossier « Toméo Reader ». Vos applications de photos peuvent la voir et la sauvegarder.</li>
+    <li>Dans un livre de texte, vous pouvez aussi copier ou partager un passage sélectionné.</li>
+  </ul>
+
+  <h2>4. Autorisations de l’appareil</h2>
+  <ul>
+    <li><strong>Accès au réseau</strong> : sert à rechercher et à joindre les serveurs de fichiers.</li>
+    <li><strong>Réception multidiffusion Wi-Fi</strong> : sert à la recherche des serveurs sur le réseau local.</li>
+  </ul>
+  <p>L’application ne demande aucune permission d’accès général à vos fichiers : vous choisissez chaque dossier dans le sélecteur d’Android, qui donne alors un droit de lecture et d’écriture sur ce dossier. L’application ne modifie pas vos livres ; elle n’en supprime un que sur votre confirmation. Elle ne demande accès ni à votre position, ni à vos contacts, ni à votre appareil photo, ni à votre micro.</p>
+
+  <h2>5. Connexions réseau</h2>
+  <p><strong>Recherche des serveurs.</strong> Quand vous ouvrez l’écran d’ajout d’un partage réseau, l’application recherche les serveurs de fichiers de votre réseau local. Elle interroge les annonces du réseau (mDNS) et essaie d’ouvrir une connexion vers les adresses voisines de la vôtre (jusqu’à 254 par réseau), sans rien y envoyer. Elle demande aussi le nom des serveurs trouvés au service de noms (DNS) configuré sur votre appareil. La recherche s’arrête quand vous choisissez un serveur ou quittez l’écran.</p>
+  <p><strong>Connexion à vos serveurs.</strong> L’application se connecte, par le protocole SMB, aux serveurs que vous ajoutez, avec le compte que vous saisissez, ou sans compte. Elle s’y reconnecte d’elle-même pour mettre à jour la bibliothèque et le Coffre, par exemple au démarrage. Elle <strong>n’exige pas que la connexion soit chiffrée</strong> : selon votre serveur, vos livres et le contenu du Coffre peuvent circuler en clair entre l’appareil et lui. L’application accepte l’adresse que vous donnez, sans vérifier qu’elle se trouve sur votre réseau local.</p>
+  <p><strong>Liens dans les livres.</strong> Un lien vers Internet dans un livre EPUB n’est pas ouvert par l’application.</p>
+  <p>L’application ne télécharge aucun livre depuis un site ou un catalogue.</p>
+
+  <h2>6. Publicité et suivi</h2>
+  <p>Toméo Reader ne contient <strong>aucune publicité</strong> et n’utilise <strong>aucun identifiant publicitaire</strong>. L’identifiant aléatoire décrit plus haut ne sert qu’à distinguer vos appareils dans le Coffre.</p>
+
+  <h2>7. Effacer vos données</h2>
+  <ul>
+    <li><strong>Sur l’appareil</strong> : désinstallez l’application, ou effacez ses données dans les réglages d’Android. L’application n’a pas de bouton pour tout effacer ; « Vider le cache » n’efface que les pages extraites, les copies des pages partagées et, au choix, les couvertures.</li>
+    <li><strong>Le Coffre, les exports et les images enregistrées</strong> restent où vous les avez mis : supprimez-les vous-même.</li>
+    <li><strong>La sauvegarde Android</strong> se gère dans votre compte Google. Si elle existe encore, vos données de lecture peuvent revenir quand vous réinstallez l’application.</li>
+  </ul>
+  <p>Nous ne pouvons rien effacer à votre place : l’application ne nous envoie aucune donnée.</p>
+
+  <h2>8. Enfants</h2>
+  <p>L’application n’est pas destinée aux enfants et s’adresse à un public de 18 ans et plus. Elle n’envoie à son développeur aucune donnée, quel que soit l’âge de la personne qui l’utilise.</p>
+
+  <h2>9. Modifications de cette politique</h2>
+  <p>Cette politique pourra être mise à jour pour refléter des évolutions de l’application. La date de dernière mise à jour ci-dessus sera modifiée en conséquence.</p>
+
+  <h2>10. Contact</h2>
+  <p>Une question ? Écrivez-nous à <a href="mailto:contact.application.tomeo@gmail.com">contact.application.tomeo@gmail.com</a>.</p>
+  </section>
+
+  <hr>
+
+  <section id="en" lang="en">
+  <h1>Toméo Reader Privacy Policy</h1>
+  <p class="sub">Last updated: December 25, 2026</p>
+
+  <div class="card">
+    <strong>In short:</strong> Toméo Reader requires no account and sends <strong>no data to its developer</strong>. The app contains no advertising and no analytics. Your reading data is stored on your device; it can leave it through Android backup, if that is turned on, and through the Vault, export or sharing, if you use them. This page explains each case.
+  </div>
+
+  <h2>1. Who we are</h2>
+  <p>Toméo Reader is an Android app that reads your comic, manga, webtoon, PDF and EPUB files, from your device or from a file server (NAS). It provides no books. For any question about this policy, you can write to <a href="mailto:contact.application.tomeo@gmail.com">contact.application.tomeo@gmail.com</a>.</p>
+
+  <h2>2. Data we collect</h2>
+  <p><strong>None.</strong> The app creates no account and sends no data to its developer, who runs no server for it. It contains no advertising, no analytics tool and no crash reporting tool.</p>
+  <p>Google Play, which distributes the app, is a Google service: it may provide the developer with statistics and crash reports, depending on your device settings.</p>
+
+  <h2>3. Where your data is</h2>
+
+  <h3>On your device</h3>
+  <p>The app stores in its private storage:</p>
+  <ul>
+    <li>for each book you read or mark, the file name and size, the page, reading dates, status (read, favorite, hidden), collections, bookmarks, and your corrections to its title or series. In a text-based book, a bookmark also keeps a short excerpt of the passage;</li>
+    <li>your settings, and your per-series settings;</li>
+    <li>the list of your folders and servers (address, share, user name), and an index of the books they contain;</li>
+    <li>covers, pages extracted from archives, and the books you choose to keep on the device;</li>
+    <li>a random identifier and the device model, used by the Vault. They do not leave the device unless you use the Vault or export your data.</li>
+  </ul>
+  <p>The password of a network share is encrypted on the device, with a key protected by the Android Keystore. It is written neither to the Vault nor to exports.</p>
+  <p>A file opened from another app is not modified. Its progress is kept, under its name.</p>
+
+  <h3>In Android backup, if it is turned on</h3>
+  <p>If Android backup is turned on for your device, it may include your settings and your reading data: file names, dates and progress, hidden books, corrections, collections, bookmarks and their short excerpts. Android makes this backup to your Google Account, not to us. The same data may be copied when you transfer from one device to another.</p>
+  <p>The app’s backup rules <strong>exclude</strong> passwords, server addresses, the library index and the books.</p>
+
+  <h3>In the Vault, if you turn it on</h3>
+  <p>The Vault shares your reading data between your devices. It is optional and stays off until you choose its location: a folder on the device or a network share. After that, it syncs without any further action from you. Each device writes to it your progress, reading dates, favorites, hidden books, collections, bookmarks and their excerpts, corrections, per-series settings, the names of the files you read, as well as a random identifier, the device name and the device model.</p>
+  <p>This data is readable and <strong>is not encrypted</strong>: anyone with access to that folder can read it. If that folder is synced by an online service, that service receives it.</p>
+
+  <h3>In an export or a share, at your request</h3>
+  <ul>
+    <li><strong>Export</strong> writes a file with the same content as the Vault, unencrypted, to the folder you choose.</li>
+    <li><strong>Share page</strong> sends the page image, named after the book, through the Android share sheet. A copy of that image stays in the app’s cache. It is erased by the next share, by “Clear cache”, or the first time the app starts after one day.</li>
+    <li><strong>Save page</strong> adds the image to your pictures, in the “Toméo Reader” folder. Your photo apps can see it and back it up.</li>
+    <li>In a text-based book, you can also copy or share a selected passage.</li>
+  </ul>
+
+  <h2>4. Device permissions</h2>
+  <ul>
+    <li><strong>Network access</strong>: used to find and reach file servers.</li>
+    <li><strong>Wi-Fi multicast reception</strong>: used to find servers on the local network.</li>
+  </ul>
+  <p>The app asks for no general access to your files: you choose each folder in the Android picker, which then grants read and write access to that folder. The app does not modify your books; it deletes one only when you confirm it. It does not ask for access to your location, contacts, camera or microphone.</p>
+
+  <h2>5. Network connections</h2>
+  <p><strong>Finding servers.</strong> When you open the screen for adding a network share, the app looks for file servers on your local network. It queries network announcements (mDNS) and tries to open a connection to the addresses around yours (up to 254 per network), without sending anything to them. It also asks the name service (DNS) configured on your device for the names of the servers it finds. The search stops when you choose a server or leave the screen.</p>
+  <p><strong>Connecting to your servers.</strong> The app connects, over the SMB protocol, to the servers you add, with the account you enter, or without one. It reconnects on its own to update the library and the Vault, for example at startup. It <strong>does not require the connection to be encrypted</strong>: depending on your server, your books and the content of the Vault may travel unencrypted between the device and the server. The app accepts the address you give, without checking that it is on your local network.</p>
+  <p><strong>Links in books.</strong> A link to the Internet in an EPUB book is not opened by the app.</p>
+  <p>The app downloads no books from any website or catalog.</p>
+
+  <h2>6. Advertising and tracking</h2>
+  <p>Toméo Reader contains <strong>no advertising</strong> and uses <strong>no advertising identifier</strong>. The random identifier described above is only used to tell your devices apart in the Vault.</p>
+
+  <h2>7. Deleting your data</h2>
+  <ul>
+    <li><strong>On the device</strong>: uninstall the app, or clear its data in the Android settings. The app has no button to erase everything; “Clear cache” only removes extracted pages, copies of shared pages and, if you choose, covers.</li>
+    <li><strong>The Vault, exports and saved images</strong> stay where you put them: delete them yourself.</li>
+    <li><strong>Android backup</strong> is managed in your Google Account. If it still exists, your reading data may come back when you reinstall the app.</li>
+  </ul>
+  <p>We cannot delete anything for you: the app sends us no data.</p>
+
+  <h2>8. Children</h2>
+  <p>Toméo Reader is not intended for children and is aimed at people aged 18 and over. The app sends no data to its developer, whatever the age of the person using it.</p>
+
+  <h2>9. Changes to this policy</h2>
+  <p>This policy may be updated to reflect changes in the app. The “last updated” date above will be changed accordingly.</p>
+
+  <h2>10. Contact</h2>
+  <p>Questions? Write to <a href="mailto:contact.application.tomeo@gmail.com">contact.application.tomeo@gmail.com</a>.</p>
+  </section>
+
+  <footer>© 2026 Toméo Reader</footer>
+</main>
+</body>
+</html>
